@@ -18,24 +18,28 @@ jobs:
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v4
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
+      - name: Set up Python
+        uses: actions/setup-python@v5
         with:
-          github_user_name: Rustem82
-          outputs: |
-            assets/snake.svg?palette=github-dark&color_snake=%23b889ff&color_dots=%23162338,%23294b75,%23396ca2,%234d9fe0,%237ae8ff
+          python-version: "3.12"
+      - name: Install image generator
+        run: python -m pip install Pillow==11.3.0
+      - name: Generate contribution snake GIF
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/update_snake.py
       - name: Generate statistics
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 scripts/update_stats.py
-      - name: Save generated SVGs
+        run: python scripts/update_stats.py
+      - name: Save updated animations
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/snake.svg assets/statistics.svg
+          git add assets/snake.gif assets/statistics.svg
           if git diff --cached --quiet; then
             echo "No updates."
           else
-            git commit -m "Update profile statistics and contribution snake"
+            git commit -m "Update profile statistics and animated snake"
             git push
           fi
