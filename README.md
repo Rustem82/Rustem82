@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/neural-banner.svg" width="900" alt="Rustem Allanyazov — AI Researcher &amp; NLP Developer">
+<img src="./assets/neural-banner.svg" width="900" alt="RusAllan — AI Researcher &amp; NLP Developer">
 
 <img src="./assets/typing.svg" width="900" alt="AI Researcher, English–Karakalpak Machine Translation, Semantic Analysis and Deep Learning">
 
