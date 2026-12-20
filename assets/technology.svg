@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="218" viewBox="0 0 900 218" role="img" aria-label="Python, PyTorch, TensorFlow, Hugging Face, Transformers, scikit-learn, Flask, Django, PostgreSQL and Git">
+<defs>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#081325"/><stop offset=".52" stop-color="#101939"/><stop offset="1" stop-color="#230e3f"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#24d8ff"/><stop offset="1" stop-color="#ad79ff"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#7345ef" stop-opacity=".35"/><stop offset="1" stop-color="#7345ef" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#6f92e5" stroke-opacity=".07"/></pattern>
+</defs>
+<rect x="2" y="2" width="896" height="214" rx="17" fill="url(#bg)" stroke="#344672"/>
+<g transform="translate(18 18)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#54b4ff" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-0.00s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#54b4ff" fill-opacity=".12" stroke="#54b4ff" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#54b4ff" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">PY</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">Python</text>
+ <circle cx="150" cy="13" r="3" fill="#54b4ff"><animate attributeName="opacity" values=".2;1;.2" begin="-0.00s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(192 18)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#ff8565" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-0.45s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#ff8565" fill-opacity=".12" stroke="#ff8565" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#ff8565" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">PT</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">PyTorch</text>
+ <circle cx="150" cy="13" r="3" fill="#ff8565"><animate attributeName="opacity" values=".2;1;.2" begin="-0.45s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(366 18)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#ffb63f" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-0.90s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#ffb63f" fill-opacity=".12" stroke="#ffb63f" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#ffb63f" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">TF</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">TensorFlow</text>
+ <circle cx="150" cy="13" r="3" fill="#ffb63f"><animate attributeName="opacity" values=".2;1;.2" begin="-0.90s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(540 18)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#f8d66c" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-1.35s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#f8d66c" fill-opacity=".12" stroke="#f8d66c" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#f8d66c" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">HF</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">Hugging Face</text>
+ <circle cx="150" cy="13" r="3" fill="#f8d66c"><animate attributeName="opacity" values=".2;1;.2" begin="-1.35s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(714 18)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#b999ff" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-1.80s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#b999ff" fill-opacity=".12" stroke="#b999ff" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#b999ff" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">TR</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">Transformers</text>
+ <circle cx="150" cy="13" r="3" fill="#b999ff"><animate attributeName="opacity" values=".2;1;.2" begin="-1.80s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(18 114)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#f4a04d" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-2.25s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#f4a04d" fill-opacity=".12" stroke="#f4a04d" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#f4a04d" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">SK</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">scikit-learn</text>
+ <circle cx="150" cy="13" r="3" fill="#f4a04d"><animate attributeName="opacity" values=".2;1;.2" begin="-2.25s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(192 114)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#d4e5ff" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-2.70s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#d4e5ff" fill-opacity=".12" stroke="#d4e5ff" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#d4e5ff" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">FL</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">Flask</text>
+ <circle cx="150" cy="13" r="3" fill="#d4e5ff"><animate attributeName="opacity" values=".2;1;.2" begin="-2.70s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(366 114)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#55e0b3" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-3.15s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#55e0b3" fill-opacity=".12" stroke="#55e0b3" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#55e0b3" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">DJ</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">Django</text>
+ <circle cx="150" cy="13" r="3" fill="#55e0b3"><animate attributeName="opacity" values=".2;1;.2" begin="-3.15s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(540 114)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#70b9e7" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-3.60s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#70b9e7" fill-opacity=".12" stroke="#70b9e7" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#70b9e7" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">PG</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">PostgreSQL</text>
+ <circle cx="150" cy="13" r="3" fill="#70b9e7"><animate attributeName="opacity" values=".2;1;.2" begin="-3.60s" dur="4s" repeatCount="indefinite"/></circle></g><g transform="translate(714 114)"><rect width="168" height="86" rx="12" fill="#111c35" stroke="#36476e"/>
+ <rect x="0.8" y="0.8" width="166.4" height="84.4" rx="11.5" fill="none" stroke="#ef805d" stroke-opacity=".2"><animate attributeName="stroke-opacity" values=".15;.9;.15" begin="-4.05s" dur="4s" repeatCount="indefinite"/></rect>
+ <rect x="58" y="11" width="52" height="37" rx="8" fill="#ef805d" fill-opacity=".12" stroke="#ef805d" stroke-opacity=".5"/>
+ <text x="84" y="36" fill="#ef805d" font-family="monospace" font-weight="bold" font-size="18" text-anchor="middle">GIT</text>
+ <text x="84" y="70" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#dbe7ff">Git</text>
+ <circle cx="150" cy="13" r="3" fill="#ef805d"><animate attributeName="opacity" values=".2;1;.2" begin="-4.05s" dur="4s" repeatCount="indefinite"/></circle></g></svg>
